@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" fill="none">
+  <!-- Woven thread mark — interlocking H shape with textile weave -->
+  <g>
+    <!-- Left vertical bar -->
+    <rect x="4" y="10" width="7" height="52" fill="#C49034"/>
+    <!-- Right vertical bar -->
+    <rect x="33" y="10" width="7" height="52" fill="#C49034"/>
+    <!-- Cross bar -->
+    <rect x="4" y="32" width="36" height="8" fill="#C49034"/>
+    <!-- Woven accent lines on left bar -->
+    <rect x="4" y="14" width="7" height="2" fill="#E8B84B" opacity="0.7"/>
+    <rect x="4" y="22" width="7" height="2" fill="#E8B84B" opacity="0.5"/>
+    <rect x="4" y="44" width="7" height="2" fill="#E8B84B" opacity="0.7"/>
+    <rect x="4" y="52" width="7" height="2" fill="#E8B84B" opacity="0.5"/>
+    <!-- Woven accent lines on right bar -->
+    <rect x="33" y="18" width="7" height="2" fill="#E8B84B" opacity="0.7"/>
+    <rect x="33" y="26" width="7" height="2" fill="#E8B84B" opacity="0.5"/>
+    <rect x="33" y="46" width="7" height="2" fill="#E8B84B" opacity="0.7"/>
+    <rect x="33" y="56" width="7" height="2" fill="#E8B84B" opacity="0.5"/>
+    <!-- Thin vertical accent line left of mark -->
+    <rect x="0" y="10" width="1.5" height="52" fill="#C49034" opacity="0.4"/>
+    <!-- Thin vertical accent line right of mark -->
+    <rect x="42.5" y="10" width="1.5" height="52" fill="#C49034" opacity="0.4"/>
+  </g>
+
+  <!-- Wordmark -->
+  <!-- HOMECARE -->
+  <text x="58" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" letter-spacing="3" fill="#1a1e2e">HOMECARE</text>
+  <!-- TEXTILES -->
+  <text x="59" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="400" letter-spacing="8" fill="#C49034">TEXTILES</text>
+
+  <!-- Thin rule under HOMECARE -->
+  <rect x="58" y="42" width="258" height="0.8" fill="#C49034" opacity="0.35"/>
+
+  <!-- EST tag far right -->
+  <text x="288" y="32" font-family="Arial, sans-serif" font-size="7" font-weight="600" letter-spacing="1.5" fill="#1a1e2e" opacity="0.45">EST.</text>
+  <text x="283" y="42" font-family="Arial, sans-serif" font-size="7" font-weight="700" letter-spacing="1" fill="#C49034" opacity="0.7">1994</text>
+</svg>

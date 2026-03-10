@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — Homecare Textiles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <style>
+    .product-tag { background:var(--bg2); border:1px solid var(--border); color:var(--fg-muted); font-size:.8rem; padding:.4rem .9rem; display:inline-block; transition:all .2s; }
+    .product-tag:hover { background:var(--gold); color:var(--charcoal); border-color:var(--gold); }
+    .product-tag-sm { background:var(--bg2); border:1px solid var(--border); color:var(--fg-muted); font-size:.72rem; padding:.3rem .7rem; display:inline-block; }
+  </style>
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Manufacturer & Exporter Since 1994 — Karachi, Pakistan</span>
+      <div class="topbar-right">
+        <a href="tel:02132563025">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.58 3.29a2 2 0 0 1 1.81-2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16z"/></svg>
+          021-32563025
+        </a>
+        <a href="mailto:contact@homecaretextiles.com">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          contact@homecaretextiles.com
+        </a>
+      </div>
+    </div>
+  </div>
+  <!-- NAVBAR -->
+  <nav id="mainNav">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo" style="display:flex;align-items:center;">
+        <img src="assets/logo.svg" alt="Homecare Textiles" style="height:50px;width:auto;display:block;" onerror="this.style.display='none';document.getElementById('logoFb').style.display='block'">
+        <div id="logoFb" class="nav-logo-wordmark" style="display:none;">Homecare <span>Textiles</span></div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Products</a>
+        <a href="manufacturing.html">Manufacturing</a>
+        <a href="global-reach.html">Global Reach</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="nav-cta">Get a Quote</a>
+      </div>
+      <div class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+  <!-- MOBILE MENU -->
+  <div class="nav-mobile" id="navMobile">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="products.html">Products</a>
+    <a href="manufacturing.html">Manufacturing</a>
+    <a href="global-reach.html">Global Reach</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="nav-mobile-cta">Get a Quote</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero-full">
+    <img src="assets/hero-main.jpg"
+         alt="Homecare Textiles — Premium Home Textiles" loading="eager">
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-label">Manufacturer &amp; Exporter Since 1994</div>
+        <h1>Revolutionizing<br>Home Comfort</h1>
+        <p>Premium quality home textiles manufactured in Pakistan — exported to 20+ countries worldwide. Four state-of-the-art manufacturing units serving global markets.</p>
+        <div class="hero-btns">
+          <a href="products.html" class="btn-gold">
+            Explore Products
+            <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="contact.html" class="btn-ghost-white">Request a Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="reveal">
+          <svg class="stat-icon" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <div class="stat-value">4</div>
+          <div class="stat-label">Manufacturing Units</div>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <svg class="stat-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <div class="stat-value">20+</div>
+          <div class="stat-label">Export Countries</div>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <svg class="stat-icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+          <div class="stat-value">30+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="reveal reveal-delay-3">
+          <svg class="stat-icon" viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          <div class="stat-value">24M+</div>
+          <div class="stat-label">Meters Annually</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY SECTION -->
+  <section class="section-pad" style="background:var(--bg);">
+    <div class="container">
+      <div class="story-grid">
+        <div class="reveal">
+          <div class="section-header">
+            <div class="section-label">Our Heritage</div>
+            <h2 class="section-heading">The Homecare<br>Textile Story</h2>
+          </div>
+          <div class="story-text">
+            <p>Thirty years ago, a young man with little more than determination and a dream embarked on a journey to redefine the textile industry. With no wealth to his name but an abundance of resilience, he began with a small workshop and a single machine, driven by a vision to create high-quality fabrics.</p>
+            <p>Today, Homecare Textiles operates four state-of-the-art manufacturing units, producing over 6,000 knitted products and 24 million meters of woven products annually — exporting to over 20 countries worldwide.</p>
+          </div>
+          <a href="about.html" class="btn-dark" style="margin-top:2rem;">
+            Read Our Full Story
+            <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+        <div class="story-img-wrap reveal reveal-delay-1">
+          <img src="assets/manufacturing.jpg" alt="Homecare Textiles manufacturing">
+          <div class="story-badge">
+            <div class="story-badge-line1">Since</div>
+            <div class="story-badge-line2">1994</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT CATEGORIES -->
+  <section class="section-pad" style="background:var(--bg2);">
+    <div class="container">
+      <div class="section-header centered reveal">
+        <div class="section-label">Our Collections</div>
+        <h2 class="section-heading">Product Range</h2>
+        <p class="section-desc">From premium bedding to institutional textiles — a comprehensive range of high-quality products for global markets.</p>
+      </div>
+      <div class="cat-grid">
+        <a href="products.html" class="cat-card reveal">
+          <div class="cat-card-img"><img src="https://homecaretextiles.com/wp-content/uploads/2025/01/1.jpg" onerror="this.src='assets/hero-bedding.jpg'" alt="Knit Range" loading="lazy"></div>
+          <div class="cat-card-body"><div class="cat-card-label">Dyed &amp; Printed</div><div class="cat-card-title">Knit Range</div><div class="cat-card-desc">Jersey Sheets, Cotton Blankets, Fitted Sheets, Tencel Sheets, Modal Sheets</div></div>
+        </a>
+        <a href="products.html" class="cat-card reveal reveal-delay-1">
+          <div class="cat-card-img"><img src="https://homecaretextiles.com/wp-content/uploads/2025/01/6.jpg" onerror="this.src='assets/hero-bedding.jpg'" alt="Woven Range" loading="lazy"></div>
+          <div class="cat-card-body"><div class="cat-card-label">Dyed &amp; Printed</div><div class="cat-card-title">Woven Range</div><div class="cat-card-desc">Flannel, Seersucker, Muslin, Sateen, Percale, Microfiber Sheets</div></div>
+        </a>
+        <a href="products.html" class="cat-card reveal reveal-delay-2">
+          <div class="cat-card-img"><img src="https://homecaretextiles.com/wp-content/uploads/2025/01/5.jpg" onerror="this.src='assets/towels.jpg'" alt="Bath Range" loading="lazy"></div>
+          <div class="cat-card-body"><div class="cat-card-label">Dyed, White &amp; Embroidered</div><div class="cat-card-title">Bath Range</div><div class="cat-card-desc">Bath Sheets, Towels, Embroidered Towels, Bathrobes</div></div>
+        </a>
+        <a href="products.html" class="cat-card reveal reveal-delay-3">
+          <div class="cat-card-img"><img src="https://homecaretextiles.com/wp-content/uploads/2025/01/3.jpg" onerror="this.src='assets/curtains.jpg'" alt="Curtains" loading="lazy"></div>
+          <div class="cat-card-body"><div class="cat-card-label">Dyed &amp; Printed</div><div class="cat-card-title">Curtains</div><div class="cat-card-desc">Pencil Pleats, Ring Eyelet, Tab-Top, Tape, Loop</div></div>
+        </a>
+        <a href="products.html" class="cat-card reveal">
+          <div class="cat-card-img"><img src="https://homecaretextiles.com/wp-content/uploads/2025/01/4.jpg" onerror="this.src='assets/baby-essentials.jpg'" alt="Baby Essentials" loading="lazy"></div>
+          <div class="cat-card-body"><div class="cat-card-label">Dyed, Printed &amp; Embroidered</div><div class="cat-card-title">Baby Essentials</div><div class="cat-card-desc">Blankets, Sleeping Bags, Hooded Towels, Rompers, Bibs</div></div>
+        </a>
+        <a href="products.html" class="cat-card reveal reveal-delay-1">
+          <div class="cat-card-img"><img src="https://homecaretextiles.com/wp-content/uploads/2025/01/7.jpg" onerror="this.src='assets/apparel.jpg'" alt="Apparel Range" loading="lazy"></div>
+          <div class="cat-card-body"><div class="cat-card-label">Dyed &amp; Printed</div><div class="cat-card-title">Apparel Range</div><div class="cat-card-desc">Polo Shirts, Hoodies, PJ Suits, T-Shirts, Lounge Pants</div></div>
+        </a>
+        <a href="products.html" class="cat-card reveal reveal-delay-2" style="grid-column: span 1;">
+          <div class="cat-card-img"><img src="https://homecaretextiles.com/wp-content/uploads/2025/01/8.jpg" onerror="this.src='assets/institutional.jpg'" alt="Institutional Range" loading="lazy"></div>
+          <div class="cat-card-body"><div class="cat-card-label">Dyed, Printed &amp; Embroidered</div><div class="cat-card-title">Institutional Range</div><div class="cat-card-desc">Scrub Suits, Lab Coats, Patient Gowns, Isolation Gowns</div></div>
+        </a>
+      </div>
+      <div class="text-center mt-5 reveal">
+        <a href="products.html" class="btn-dark">
+          View All Products
+          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHOTO GALLERY SHOWCASE -->
+  <section class="section-pad" style="background:var(--charcoal);">
+    <div class="container">
+      <div class="section-header centered reveal">
+        <div class="section-label" style="color:var(--gold-lt);">Featured Products</div>
+        <h2 class="section-heading light">Our Product Gallery</h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal"><img src="https://homecaretextiles.com/wp-content/uploads/2025/01/1.jpg" onerror="this.src='assets/hero-bedding.jpg'" alt="Sheet Sets" loading="lazy"><div class="gallery-item-overlay"></div><div class="gallery-item-label">Sheet Sets</div></div>
+        <div class="gallery-item reveal reveal-delay-1"><img src="https://homecaretextiles.com/wp-content/uploads/2025/01/2.jpg" onerror="this.src='assets/hero-bedding.jpg'" alt="Quilt Cover" loading="lazy"><div class="gallery-item-overlay"></div><div class="gallery-item-label">Quilt Cover</div></div>
+        <div class="gallery-item reveal reveal-delay-2"><img src="https://homecaretextiles.com/wp-content/uploads/2025/01/9.jpg" onerror="this.src='assets/baby-essentials.jpg'" alt="Bibs" loading="lazy"><div class="gallery-item-overlay"></div><div class="gallery-item-label">Bibs</div></div>
+        <div class="gallery-item reveal reveal-delay-3"><img src="https://homecaretextiles.com/wp-content/uploads/2021/09/5.jpg" onerror="this.src='assets/towels.jpg'" alt="Bathrobe" loading="lazy"><div class="gallery-item-overlay"></div><div class="gallery-item-label">Bathrobe</div></div>
+        <div class="gallery-item reveal"><img src="https://homecaretextiles.com/wp-content/uploads/2025/01/6.jpg" onerror="this.src='assets/hero-bedding.jpg'" alt="Sheet Sets" loading="lazy"><div class="gallery-item-overlay"></div><div class="gallery-item-label">Sheet Sets</div></div>
+        <div class="gallery-item reveal reveal-delay-1"><img src="https://homecaretextiles.com/wp-content/uploads/2022/12/Canvas-Bags_002.jpg" onerror="this.src='assets/institutional.jpg'" alt="Canvas Bags" loading="lazy"><div class="gallery-item-overlay"></div><div class="gallery-item-label">Canvas Bags</div></div>
+        <div class="gallery-item reveal reveal-delay-2"><img src="https://homecaretextiles.com/wp-content/uploads/2021/09/13.jpg" onerror="this.src='assets/hero-bedding.jpg'" alt="Pillow Covers" loading="lazy"><div class="gallery-item-overlay"></div><div class="gallery-item-label">Pillow Covers</div></div>
+        <div class="gallery-item reveal reveal-delay-3"><img src="https://homecaretextiles.com/wp-content/uploads/2025/01/8.jpg" onerror="this.src='assets/institutional.jpg'" alt="Scrub Suits" loading="lazy"><div class="gallery-item-overlay"></div><div class="gallery-item-label">Scrub Suits</div></div>
+        <div class="gallery-item reveal"><img src="https://homecaretextiles.com/wp-content/uploads/2025/01/3.jpg" onerror="this.src='assets/hero-bedding.jpg'" alt="Quilt Covers" loading="lazy"><div class="gallery-item-overlay"></div><div class="gallery-item-label">Quilt Covers</div></div>
+        <div class="gallery-item reveal reveal-delay-1"><img src="https://homecaretextiles.com/wp-content/uploads/2025/01/4.jpg" onerror="this.src='assets/baby-essentials.jpg'" alt="Baby Blanket" loading="lazy"><div class="gallery-item-overlay"></div><div class="gallery-item-label">Baby Blanket</div></div>
+        <div class="gallery-item reveal reveal-delay-2"><img src="https://homecaretextiles.com/wp-content/uploads/2025/01/7.jpg" onerror="this.src='assets/apparel.jpg'" alt="Polo T-Shirt" loading="lazy"><div class="gallery-item-overlay"></div><div class="gallery-item-label">Polo T-Shirt</div></div>
+        <div class="gallery-item reveal reveal-delay-3"><img src="https://homecaretextiles.com/wp-content/uploads/2025/01/5.jpg" onerror="this.src='assets/towels.jpg'" alt="Bath Towel" loading="lazy"><div class="gallery-item-overlay"></div><div class="gallery-item-label">Bath Towel</div></div>
+        <div class="gallery-item reveal"><img src="https://homecaretextiles.com/wp-content/uploads/2022/12/11.jpg" onerror="this.src='assets/towels.jpg'" alt="Hooded Towel" loading="lazy"><div class="gallery-item-overlay"></div><div class="gallery-item-label">Hooded Towel</div></div>
+        <div class="gallery-item reveal reveal-delay-1"><img src="https://homecaretextiles.com/wp-content/uploads/2022/12/15.jpg" onerror="this.src='assets/hero-bedding.jpg'" alt="Blankets" loading="lazy"><div class="gallery-item-overlay"></div><div class="gallery-item-label">Blankets</div></div>
+        <div class="gallery-item reveal reveal-delay-2"><img src="https://homecaretextiles.com/wp-content/uploads/2022/12/Canvas_bags.jpg" onerror="this.src='assets/institutional.jpg'" alt="Tote Bags" loading="lazy"><div class="gallery-item-overlay"></div><div class="gallery-item-label">Tote Bags</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="reveal">
+        <h2>Ready to Partner With Us?</h2>
+        <p>Whether you're a retailer, distributor, or hospitality brand — we deliver premium textiles worldwide.</p>
+        <a href="contact.html" class="btn-gold">
+          Request a Quote
+          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-wordmark">Homecare <span>Textiles</span></div>
+            <p>A legacy of excellence since 1994. Premium home textile manufacturer &amp; exporter from Pakistan to the world.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="manufacturing.html">Manufacturing</a></li>
+              <li><a href="global-reach.html">Global Reach</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Head Office &amp; Knits Unit</h4>
+            <div class="footer-contact-list">
+              <div class="footer-contact-item">
+                <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>D-115 and D-117, S.I.T.E., Karachi, 75700, Pakistan.</span>
+              </div>
+              <div class="footer-contact-item">
+                <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.58 3.29a2 2 0 0 1 1.81-2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16z"/></svg>
+                <span>021-32563025-26</span>
+              </div>
+              <div class="footer-contact-item">
+                <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <span>contact@homecaretextiles.com</span>
+              </div>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Woven Processing Unit</h4>
+            <div class="footer-contact-list">
+              <div class="footer-contact-item">
+                <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>A-22, North West Industrial Zone, Port Qasim, Karachi, Pakistan.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 Homecare Textiles. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
